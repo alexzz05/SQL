@@ -23,6 +23,8 @@ CREATE TABLE animal(
 	any_naixement SMALLINT,
 	pais_origen VARCHAR(20),
 	continent VARCHAR(15),
-	id_zoo INT FOREIGN KEY (id_zoo) REFERENCES zoo(id_zoo) NOT NULL,
-	id_especie INT FOREIGN KEY (id_especie) REFERENCES especie(id_especie)NOT NULL
+	id_zoo INT NOT NULL,
+	id_especie INT NOT NULL,
+	FOREIGN KEY (id_zoo) REFERENCES zoo(id_zoo),
+	FOREIGN KEY (id_especie) REFERENCES especie(id_especie)
 );
