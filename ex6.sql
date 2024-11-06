@@ -5,7 +5,7 @@ CREATE TABLE zoo(
 	ciutat_zoo VARCHAR(20),
 	pais_zoo CHAR(15),
 	pressupost_zoo UNSIGNED INT,
-	grandaria_zoo UNSIGNED CHECK (grandaria_zoo > 1000 AND < 1000000)INT
+	grandaria_zoo INT UNSIGNED CHECK (grandaria_zoo > 1000 AND < 1000000)
 );
 
 CREATE TABLE especie(
