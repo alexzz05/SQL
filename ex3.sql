@@ -2,7 +2,7 @@
 CREATE TABLE alumne (
 	num_matricula VARCHAR(9) PRIMARY KEY,
 	data_naixement DATE,
-	telefon INT,
+	telefon VARCHAR(15),
 	nom_alum VARCHAR(50) NOT NULL
 );
 
