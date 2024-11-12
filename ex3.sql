@@ -15,7 +15,7 @@ CREATE TABLE profesor (
 	id_prof INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
 	nif_prof CHAR(15) NOT NULL,
 	nom VARCHAR(15) NOT NULL,
-	telefon INT NOT NULL
+	telefon VARCHAR(15)
 );
 
 CREATE TABLE alumne_assignatura (
