@@ -3,19 +3,19 @@ CREATE TABLE alumne (
 	num_matricula VARCHAR(9) PRIMARY KEY,
 	data_naixement DATE,
 	telefon INT,
-	nom VARCHAR(50)
+	nom_alum VARCHAR(50) NOT NULL
 );
 
 CREATE TABLE assignatura (
 	codi VARCHAR(10) PRIMARY KEY,
-	nom CHAR(15)
+	nom_assig CHAR(15) NOT NULL
 );
 
 CREATE TABLE profesor (
-	id_p VARCHAR(10) PRIMARY KEY,
-	nif_p CHAR(15),
-	nom VARCHAR(15),
-	telefon INT
+	id_prof VARCHAR(10) AUTO_INCREMENT PRIMARY KEY,
+	nif_prof CHAR(15) NOT NULL,
+	nom VARCHAR(15) NOT NULL,
+	telefon INT NOT NULL
 );
 
 CREATE TABLE alumne_assignatura (
