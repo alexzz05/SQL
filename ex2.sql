@@ -3,7 +3,7 @@ CREATE TABLE mechanics (
 
 	dni VARCHAR(9) PRIMARY KEY,
 	nom VARCHAR(15),
-	edat TINYINT(100)
+	edat TINYINT UNSIGNED NOT NULL
 
 );
 
