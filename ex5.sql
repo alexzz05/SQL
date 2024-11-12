@@ -6,14 +6,12 @@ CREATE TABLE procurador (
 	dni_procurador VARCHAR(9)
 );
 
-
 CREATE TABLE client (
 	id_client INT AUTO_INCREMENT PRIMARY KEY,
 	dni_client VARCHAR(9),
 	nom_client CHAR(15),
 	adreça_client VARCHAR(30)
 );
-
 
 CREATE TABLE assumpte (
 	id_assumpte INT AUTO_INCREMENT PRIMARY KEY,
