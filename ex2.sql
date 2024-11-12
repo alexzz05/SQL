@@ -12,7 +12,7 @@ CREATE TABLE vehicles (
 	matricula VARCHAR(8),
 	propietari VARCHAR(15),
 	marca VARCHAR(9),
-	reparat_per INT UNSIGNED,
+	reparat_per VARCHAR(9) UNSIGNED,
 
 	PRIMARY KEY (matricula),
 	FOREIGN KEY (reparat_per) REFERENCES mechanics(dni)
