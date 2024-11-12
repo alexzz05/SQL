@@ -17,8 +17,8 @@ CREATE TABLE client (
 
 CREATE TABLE assumpte (
 	id_assumpte INT AUTO_INCREMENT PRIMARY KEY,
-	periode VARCHAR,
-	estat BOOL, 
-	id_client INT, FOREIGN KEY (id_client) REFERENCES client(id_client)
+	periode VARCHAR(20),
+	estat BOOLEAN, 
+	id_client INT, FOREIGN KEY (id_client) REFERENCES client(id_client),
 	id_procurador INT, FOREIGN KEY (id_procurador) REFERENCES procurador(id_procurador)
 );
