@@ -15,8 +15,8 @@ DESCRIBE animals;
 CREATE TABLE encanteris(
 	data_encanteri DATE,
 	nom_mag VARCHAR(15),
-	id_anima_encantat INT,
-	FOREIGN KEY (id_anima_encantat) REFERENCES animals(id)
+	id_animal_encantat INT,
+	FOREIGN KEY (id_animal_encantat) REFERENCES animals(id)
 );
 
 
