@@ -1,20 +1,16 @@
 
 CREATE TABLE mechanics (
-
 	dni VARCHAR(9) PRIMARY KEY,
-	nom VARCHAR(15),
-	edat TINYINT UNSIGNED NOT NULL
+	nom VARCHAR(15) NOT NULL,
+	edat TINYINT UNSIGNED
 
 );
 
 CREATE TABLE vehicles (
-
-	matricula VARCHAR(8),
-	propietari VARCHAR(15),
-	marca VARCHAR(9),
+	matricula VARCHAR(8) PRIMARY KEY,
+	propietari VARCHAR(15) NOT NULL,
+	marca VARCHAR(9) NOT NULL,
 	reparat_per VARCHAR(9) NOT NULL,
-
-	PRIMARY KEY (matricula),
 	FOREIGN KEY (reparat_per) REFERENCES mechanics(dni)
 );
 
