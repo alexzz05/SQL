@@ -8,12 +8,12 @@ CREATE TABLE alumne (
 
 CREATE TABLE assignatura (
 	codi VARCHAR(10) PRIMARY KEY,
-	nom_assig CHAR(15) NOT NULL
+	nom_assig VARCHAR(15) NOT NULL
 );
 
 CREATE TABLE profesor (
 	id_prof INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-	nif_prof CHAR(15) NOT NULL,
+	nif_prof VARCHAR(15) NOT NULL,
 	nom VARCHAR(15) NOT NULL,
 	telefon VARCHAR(15) NOT NULL
 );
