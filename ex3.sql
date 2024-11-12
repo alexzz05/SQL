@@ -3,7 +3,7 @@ CREATE TABLE alumne (
 	num_matricula VARCHAR(9) PRIMARY KEY,
 	data_naixement DATE,
 	telefon INT,
-	nom VARCHAR
+	nom VARCHAR(50)
 );
 
 CREATE TABLE assignatura (
@@ -19,6 +19,8 @@ CREATE TABLE profesor (
 );
 
 CREATE TABLE alumne_assignatura (
-	num_matricula VARCHAR(9)
-	codi VARCHAR(10) 
+	num_matricula VARCHAR(9) PRIMARY KEY,
+	codi VARCHAR(10) NOT NULL,
+	FOREIGN KEY (num_matricula) REFERENCES alumne(num_matricula),
+	FOREIGN KEY (codi) REFERENCES assignatura(codi)
 );
