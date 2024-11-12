@@ -1,11 +1,12 @@
 
 CREATE TABLE zoo(
 	id_zoo INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-	nom_zoo VARCHAR(20),
+	nom_zoo VARCHAR(20) NOT NULL,
 	ciutat_zoo VARCHAR(20),
 	pais_zoo CHAR(15),
 	pressupost_zoo UNSIGNED INT,
-	grandaria_zoo INT UNSIGNED CHECK (grandaria_zoo > 1000 AND < 1000000)
+	grandaria_zoo INT UNSIGNED CHECK (grandaria_zoo > 1000 AND grandaria_zoo < 1000000)
+
 );
 
 CREATE TABLE especie(
@@ -18,7 +19,7 @@ CREATE TABLE especie(
 
 CREATE TABLE animal(
 	id_animal INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-	num_identificacio INT UNSIGNED,
+	num_identificacio INT UNSIGNED NOT NULL,
 	sexe ENUM('male','female'),
 	any_naixement SMALLINT,
 	pais_origen VARCHAR(20),
