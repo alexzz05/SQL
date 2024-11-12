@@ -2,7 +2,7 @@
 CREATE TABLE regio (
 	id_regio INT AUTO_INCREMENT PRIMARY KEY,
 	nom_regio VARCHAR(10) NOT NULL
-
+);
 
 CREATE TABLE provincia (
 	codi_provincia INT AUTO_INCREMENT PRIMARY KEY,
