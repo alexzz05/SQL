@@ -7,17 +7,17 @@ CREATE TABLE regio (
 CREATE TABLE provincia (
 	codi_provincia INT AUTO_INCREMENT PRIMARY KEY,
 	nom_provincia VARCHAR(15) NOT NULL,
-	regio_id INT, FOREIGN KEY (regio_id) REFERENCES regio(id_regio)
+	regio_id INT UNSIGNED, FOREIGN KEY (regio_id) REFERENCES regio(id_regio)
 );
 	
 CREATE TABLE localitat (
 	id_localitat INT AUTO_INCREMENT PRIMARY KEY,
 	nom_localitat VARCHAR(15) NOT NULL,
-	provincia_id INT, FOREIGN KEY (provincia_id) REFERENCES provincia(codi_provincia)
+	provincia_id INT UNSIGNED, FOREIGN KEY (provincia_id) REFERENCES provincia(codi_provincia)
 );
 
 CREATE TABLE empleat (
 	id_empleat INT AUTO_INCREMENT PRIMARY KEY,
 	nom_empleat VARCHAR(15) NOT NULL,
-	localitat_id INT, FOREIGN KEY (localitat_id) REFERENCES localitat(id_localitat)
+	localitat_id INT UNSIGNED, FOREIGN KEY (localitat_id) REFERENCES localitat(id_localitat)
 );
