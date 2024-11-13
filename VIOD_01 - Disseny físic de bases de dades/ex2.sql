@@ -3,7 +3,6 @@ CREATE TABLE mechanics (
 	dni VARCHAR(9) PRIMARY KEY,
 	nom VARCHAR(15) NOT NULL,
 	edat TINYINT UNSIGNED
-
 );
 
 CREATE TABLE vehicles (
