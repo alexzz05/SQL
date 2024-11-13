@@ -40,13 +40,13 @@ INSERT INTO clients VALUES ('55667788G', 'Pikachu', 'C\ Pueblo paleta, 22');
 INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 467);
 INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 56.7);
 
-Modificamos el DNI:
+-> Modificamos el DNI:
 
 UPDATE clients
 SET dni = '12345678A'
 WHERE dni = '55667788G';
 
-Verificamos:
+-> Verificamos:
 
 SELECT * FROM pagaments_pendents WHERE dni = '12345678A';
 
