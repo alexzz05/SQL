@@ -53,9 +53,14 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 
 	--> Eliminamos un mecanico.
 
-  		Eliminar el mecanico Maria
+  		--Eliminar el mecanico Maria
 	
 			DELETE FROM mechanics WHERE dni = '23456789B';
+
+			/*
+			Al hacer esto nos encontramos con el mismo error que en el apartado anterior. Esto se debe a que tanto si modificamos el dato como si lo eliminamos lo va a intentar poner a NULL.
+			(Esto lo causa el ON UPDATE/DELETE SET NULL). Que, de nuevo, es incompatible con ek NOT NULL definido en reparat_per.
+			*/
 
 	--> Comprobamos.
 
