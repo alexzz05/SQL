@@ -39,11 +39,17 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 
 	--> Actualizamos datos.
 
- 		Actualizar el dni de Juan (mecànic)
+ 		-- Actualizar el dni de Juan
 
 			UPDATE mechanics 
 			SET dni = '11111111X' 
 			WHERE dni = '12345678A';
+
+			/*
+			Al intentar actualizar los datos de la table mechanics se produce el error "NOT NULL constraint falied: vehicles.reparat_per". 
+			Esto se debe a que cuando modificamos un registro de la tabla mechanics, tambien afecta al campo reparat_per (definido como NOT NULL) de la table vehicles.
+			Esto produce un error ya que la foreign key esta definida como ON UPDATE SET NULL, lo cual contradice al NOT NULL. 
+			*/
 
 	--> Eliminamos un mecanico.
 
