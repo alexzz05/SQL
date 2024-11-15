@@ -1,4 +1,3 @@
--- Creem la taula clients i pagaments_pendents
 
 CREATE TABLE clients (
 	dni CHAR(9) PRIMARY KEY,
