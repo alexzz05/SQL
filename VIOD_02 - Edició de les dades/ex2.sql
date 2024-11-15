@@ -14,7 +14,7 @@ CREATE TABLE pagaments_pendents (
 	ON UPDATE CASCADE
 );
 
--- Insetamos los datos de un cliente y los 2 pagos pendientes.
+-- Insertamos los datos de 1 cliente y los 2 pagos pendientes.
 
 INSERT INTO clients VALUES ('55667788G','Pikachu','C\ Pueblo paleta, 22');
 INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 467);
