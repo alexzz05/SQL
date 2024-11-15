@@ -20,7 +20,7 @@ CREATE TABLE vehicles (
 Comprova el resultat d'executar les insercions,
 actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 
-*/	--> Insertamos algunos mecanicos:
+*/	--> Insertamos algunos mecanicos.
 
 		INSERT INTO mechanics (dni, nom, edat) VALUES ('12345678A', 'Juan', 45);
 		INSERT INTO mechanics (dni, nom, edat) VALUES ('23456789B', 'Maria', 38);
