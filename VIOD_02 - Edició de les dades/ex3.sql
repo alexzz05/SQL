@@ -25,7 +25,7 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 		INSERT INTO mechanics (dni, nom, edat) VALUES ('12345678A', 'Juan', 45);
 		INSERT INTO mechanics (dni, nom, edat) VALUES ('23456789B', 'Maria', 38);
 
-	--> Insertamos algunos vehiculos con sus mecanicos asignados:
+	--> Insertamos algunos vehiculos con sus mecanicos asignados.
 
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
 		VALUES ('ABC1234', 'Carlos', 'Toyota', '12345678A');  --> vehiculo reparado por Juan
@@ -33,11 +33,11 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
 		VALUES ('DEF5678', 'Ana', 'Honda', '23456789B');  --> vehiculo reparado por Maria
 
-	--> Consultamos las tablas:
+	--> Consultamos las tablas.
 
 		SELECT * FROM vehicles;
 
-	--> Actualizamos datos:
+	--> Actualizamos datos.
 
  		Actualizar el dni de Juan (mecànic)
 
@@ -45,13 +45,13 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 			SET dni = '11111111X' 
 			WHERE dni = '12345678A';
 
-	--> Eliminamos un mecanico
+	--> Eliminamos un mecanico.
 
   		Eliminar el mecanico Maria
 	
 			DELETE FROM mechanics WHERE dni = '23456789B';
 
-	--> Comprobamos:
+	--> Comprobamos.
 
 		SELECT * FROM vehicles;
 
