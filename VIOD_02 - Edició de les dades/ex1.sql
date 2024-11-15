@@ -14,7 +14,7 @@ CREATE TABLE pagaments_pendents (
 	ON UPDATE NO ACTION
 );
 
--- Inserim un client i dos pagaments pendents
+-- Inserim un client i dos pagaments pendents.
 
 INSERT INTO clients VALUES ('55667788G','Pikachu','C\ Pueblo paleta, 22');
 INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 467);
