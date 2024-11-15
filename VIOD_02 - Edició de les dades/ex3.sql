@@ -1,12 +1,9 @@
--- Creem la taula mechanics
 
 CREATE TABLE mechanics (
     dni VARCHAR(9) PRIMARY KEY,
     nom VARCHAR(15) NOT NULL,
     edat TINYINT UNSIGNED
 );
-
--- Creem la taula vehicles
 
 CREATE TABLE vehicles (
     matricula VARCHAR(8) PRIMARY KEY,
@@ -31,10 +28,10 @@ actualitzacions i esborrats que s'han fet en les dos activitats anteriors.
 	--> Insertamos algunos vehiculos con sus mecanicos asignados:
 
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
-		VALUES ('ABC1234', 'Carlos', 'Toyota', '12345678A');  --> Reparat per Juan
+		VALUES ('ABC1234', 'Carlos', 'Toyota', '12345678A');  --> vehiculo reparado por Juan
 
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
-		VALUES ('DEF5678', 'Ana', 'Honda', '23456789B');  --> Reparat per Maria
+		VALUES ('DEF5678', 'Ana', 'Honda', '23456789B');  --> vehiculo reparado por Maria
 
 	--> Consultamos las tablas:
 
