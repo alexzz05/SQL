@@ -1,4 +1,3 @@
--- Creem la taula clients i pagaments_pendents
 
 CREATE TABLE clients (
 	dni CHAR(9) PRIMARY KEY,
@@ -15,7 +14,7 @@ CREATE TABLE pagaments_pendents (
 	ON UPDATE CASCADE
 );
 
--- Inserim un client i dos pagaments pendents
+-- Insetamos los datos de un cliente y los 2 pagos pendientes.
 
 INSERT INTO clients VALUES ('55667788G','Pikachu','C\ Pueblo paleta, 22');
 INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 467);
