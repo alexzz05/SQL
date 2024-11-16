@@ -41,7 +41,7 @@ CREATE TABLE vehicles (
 
 	--> Actualizamos datos:
 
- 		--Actualizar el dni de Juan (mecanico)
+ 		--Actualizamos el dni de Juan (mecanico)
 
 			UPDATE mechanics 
 			SET dni = '11111111X' 
