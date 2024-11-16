@@ -48,8 +48,8 @@ INSERT INTO pagaments_pendents (dni, import) VALUES ('55667788G', 56.7);
 
 	DROP TABLE clients;
 
-	/*
+/*
 	Para eliminar la tabla clients, primero debemos eliminar los registros 
 	dependientes o usar ON DELETE CASCADE para eliminar automáticamente 
 	los registros de pagaments_pendents cuando eliminamos un cliente.
-	*/
+*/
