@@ -56,3 +56,5 @@ CREATE TABLE vehicles (
 	--> Comprobamos:
 
 		SELECT * FROM vehicles;
+
+
