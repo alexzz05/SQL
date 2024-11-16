@@ -15,8 +15,8 @@ CREATE TABLE vehicles (
     marca VARCHAR(9) NOT NULL,
     reparat_per VARCHAR(9) NOT NULL,
     FOREIGN KEY (reparat_per) REFERENCES mechanics(dni)
-    ON UPDATE SET NULL    --> Si es modifica el dni del mecànic, es posa a NULL als vehicles
-    ON DELETE SET NULL    --> Si esborrem un mecànic, es posa a NULL als vehicles
+    ON UPDATE SET NULL    --> Si se modifica el dni del mecanico, se pone en NULL en vehicles
+    ON DELETE SET NULL    --> Si eliminamos un mecanico, se pone en NULL en vehicles
 );
 
 
@@ -56,4 +56,3 @@ CREATE TABLE vehicles (
 	--> Comprobamos:
 
 		SELECT * FROM vehicles;
-
