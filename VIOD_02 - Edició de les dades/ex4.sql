@@ -85,7 +85,7 @@ CREATE TABLE alumne_assignatura (
 
 /*
 d) Insereix 2 matriculacions que ha fet l’Ellie a les 2 assignatures que imparteix Joel Miller. 
-	Aquest punt s’ha de fer mitjançant transaccions.
+   Aquest punt s’ha de fer mitjançant transaccions.
 */
 
 	--> Iniciamos la transacción
@@ -119,7 +119,7 @@ d) Insereix 2 matriculacions que ha fet l’Ellie a les 2 assignatures que impar
 
 		SELECT * FROM alumne;
 
-			--> Veremos que el numero de matricula de Ellie ha cambiado y se ha aplicado a todas las tablas.
+		--> Veremos que el numero de matricula de Ellie ha cambiado y se ha aplicado a todas las tablas.
 	
 
 --f) Esborra a l’Ellie de la taula d’alumnes i verifica si hi ha hagut canvis.
@@ -133,7 +133,7 @@ d) Insereix 2 matriculacions que ha fet l’Ellie a les 2 assignatures que impar
 		
 		SELECT * FROM alumne WHERE num_matricula = '987654321';
 
-	--Veremos que la eliminación ha afectado a las tablas que dependen de alumne, como alumne_assignatura.
+		--Veremos que la eliminación ha afectado a las tablas que dependen de alumne, como alumne_assignatura.
 
 	/*
 	Como hemos configurado la base de datos con actualizaciones y eliminaciones en cascada con ON DELETE CASCADE o ON UPDATE CASCADE),
