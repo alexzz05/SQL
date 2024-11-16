@@ -30,10 +30,10 @@ CREATE TABLE vehicles (
 	--> Insertamos algunos vehiculos con sus mecanicos asignados:
 
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
-		VALUES ('ABC1234', 'Carlos', 'Toyota', '12345678A');  --> Reparat per Juan
+		VALUES ('ABC1234', 'Carlos', 'Toyota', '12345678A');  --> Reparado por Juan
 
 		INSERT INTO vehicles (matricula, propietari, marca, reparat_per) 
-		VALUES ('DEF5678', 'Ana', 'Honda', '23456789B');  --> Reparat per Maria
+		VALUES ('DEF5678', 'Ana', 'Honda', '23456789B');  --> Reparado por Maria
 
 	--> Consultamos las tablas:
 
