@@ -85,11 +85,11 @@ cada taula.
 
 		INSERT INTO empleat (id_empleat, dni_empleat, nom_empleat, telefon_empleat, salari, localitat_id) 
 		VALUES
-		(1, '12345678A', 'Jordi Grau', '934567890', 32000, 1),   -- L'Hospitalet, Barcelona
-		(2, '23456789B', 'Manuel López', '954123456', 19000, 2), -- Dos Hermanas, Sevilla
-		(3, '34567890C', 'Ana Freire', '981654321', 25000, 3),   -- Santiago, A Coruña
-		(4, '45678901D', 'Carlos González', '987345678', 72000, 4), -- Ponferrada, León
-		(5, '56789012E', 'María Jiménez', '925765432', 35000, NULL); -- Sin localidad asignada
+		(1, '12345678A', 'Jordi Grau', '634567890', 32000, 1),   -- L'Hospitalet, Barcelona
+		(2, '23456789B', 'Manuel López', '654123456', 19000, 2), -- Dos Hermanas, Sevilla
+		(3, '34567890C', 'Ana Freire', '681654321', 25000, 3),   -- Santiago, A Coruña
+		(4, '45678901D', 'Carlos González', '687345678', 72000, 4), -- Ponferrada, León
+		(5, '56789012E', 'María Jiménez', '625765432', 35000, NULL); -- Sin localidad asignada
 
 
 --> Antes de seguir, podemos verificar los datos para comprobar que esta todo correcto
