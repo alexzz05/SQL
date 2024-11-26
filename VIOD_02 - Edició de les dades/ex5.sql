@@ -35,7 +35,7 @@ CREATE TABLE empleat (
 
 /*
 
- Visita la base de dades creada durant les últimes classes i escriu
+Visita la base de dades creada durant les últimes classes i escriu
 en un fitxer mysqlinsertfeina.sql les instruccions per inserir 5 registres a
 cada taula.
 
@@ -126,8 +126,8 @@ cada taula.
 
 	Explicacion del codigo:
 
-	SELECT * FROM localitat                 -- Selecciona todos los registros de la tabla "localitat"
-	WHERE codi_localitat NOT IN (           -- Filtra los registros donde "codi_localitat" NO este en la lista generada por la subconsulta
+	SELECT * FROM localitat             -- Selecciona todos los registros de la tabla "localitat"
+	WHERE codi_localitat NOT IN (       -- Filtra los registros donde "codi_localitat" NO este en la lista generada por la subconsulta
     	SELECT DISTINCT localitat_id        -- Subconsulta: obtiene una lista de valores únicos (DISTINCT) de "localitat_id"
     	FROM empleat                        -- De la tabla "empleat"
     	WHERE localitat_id IS NOT NULL      -- Considera solo las localidades asignadas (excluye valores NULL)
