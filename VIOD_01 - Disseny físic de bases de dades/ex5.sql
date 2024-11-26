@@ -19,6 +19,6 @@ CREATE TABLE assumpte (
     estat BOOLEAN NOT NULL, 
     id_client INT UNSIGNED NOT NULL,
     id_procurador INT UNSIGNED NOT NULL,
-    FOREIGN KEY (id_client) REFERENCES client(id_client),
-    FOREIGN KEY (id_procurador) REFERENCES procurador(id_procurador)
+    FOREIGN KEY (id_client) REFERENCES client(id_client) ON DELETE CASCADE ON UPDATE CASCADE,
+    FOREIGN KEY (id_procurador) REFERENCES procurador(id_procurador) ON DELETE CASCADE ON UPDATE CASCADE
 );
