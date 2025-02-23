@@ -1,4 +1,4 @@
--- == PREPARACIÓ ==
+-- == PREPARACIÓN ==
 DROP DATABASE IF EXISTS hyrule;
 CREATE DATABASE hyrule;
 USE hyrule;
