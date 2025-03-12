@@ -29,7 +29,7 @@ SHOW GRANTS FOR 'alien'@'localhost';
 */
 
 
-CREATE USER 'clark'@'localhost' IDENNTIFIED BY 'man_of_steel';
+CREATE USER 'clark'@'localhost' IDENTIFIED BY 'man_of_steel';
 
 
 -- Aplicar los cambios
