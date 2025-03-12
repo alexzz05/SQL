@@ -88,11 +88,11 @@ SHOW GRANTS FOR 'alien'@'localhost';
 GRANT SELECT ON galaxia.NAUS TO 'clark'@'localhost';
 
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
 
--- mysql -u clark -p
+-- mysql -u root -p
 
 
 SHOW GRANTS FOR 'clark'@'localhost';
