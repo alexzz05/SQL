@@ -11,25 +11,21 @@
 
 */
 
--- Crear el usuario con una contraseña segura
-CREATE USER 'et'@'192.168.X.X' IDENTIFIED BY 'password_segura';
+CREATE USER 'et'@'IP_VALIDA' IDENTIFIED BY 'password_segura';
 
--- Otorgar permisos de INSERT sobre todas las tablas de galaxia
-GRANT INSERT ON galaxia.* TO 'et'@'192.168.X.X';
+GRANT INSERT ON galaxia.* TO 'et'@'IP_VALIDA';
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
 
 -- ----------------- cambiar a root
 
-SHOW GRANTS FOR 'et'@'192.168.X.X';
-
---debe mostrar:
- -- GRANT INSERT ON `galaxia`.* TO 'et'@'192.168.X.X'
+SHOW GRANTS FOR 'et'@'IP_VALIDA';
 
 
--- Probar la conexion como 'et' desde la maquia remota
+
+-- para probar la conexion como 'et' desde la maquia remota:
 
 -- nos itentamos conectar a Mysql de manera remota:
  -- mysql -u et -h <IP_DEL_SERVIDOR_MYSQL> -p
