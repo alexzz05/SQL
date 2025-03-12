@@ -11,14 +11,13 @@
 */
 
 
--- Crear el usuario alien@localhost con permisos de solo conexión
 CREATE USER 'alien'@'localhost' IDENTIFIED BY 'romulus24';
 
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
--- Comprobar los permisos del usuario
+
 SHOW GRANTS FOR 'alien'@'localhost';
 
 
@@ -32,10 +31,10 @@ SHOW GRANTS FOR 'alien'@'localhost';
 CREATE USER 'clark'@'localhost' IDENTIFIED BY 'man_of_steel';
 
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
--- Comprobar los permisos del usuario
+
 SHOW GRANTS FOR 'clark'@'localhost';
 
 
@@ -48,14 +47,14 @@ SHOW GRANTS FOR 'clark'@'localhost';
 GRANT SELECT ON galaxia.TRIPULANTS TO 'clark'@'localhost';
 
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
--- Comprobar los permisos de clark
+
 SHOW GRANTS FOR 'clark'@'localhost';
 
 
--- Comprobacionn SELECT
+-- Comprobacion con SELECT
 SELECT * FROM galaxia.TRIPULANTS;
 
 
@@ -68,10 +67,10 @@ SELECT * FROM galaxia.TRIPULANTS;
 GRANT SELECT, INSERT, UPDATE ON galaxia.* TO 'alien'@'localhost' WITH GRANT OPTION;
 
 
--- Aplicar los cambios
+-- Aplicamos los cambios
 FLUSH PRIVILEGES;
 
--- Comprobar los permisos de alien
+
 SHOW GRANTS FOR 'alien'@'localhost';
 
 
