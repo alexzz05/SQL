@@ -38,3 +38,11 @@ INSERT INTO TRIPULANTS (nom, càrrec) VALUES ('E.T.', 'Explorador');
 
 --comprobamos que se hayan insertado los datos
 SELECT * FROM TRIPULANTS;
+
+
+/*
+	7) Dona a et permisos de SELECT sobre els camps nom i càrrec de la taula tripulants.
+	Comprova els permisos de et i connectat amb ell per realitzar un SELECT sobre nom i càrrec de tripulants.
+
+
+*/
