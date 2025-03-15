@@ -33,3 +33,22 @@ SELECT user, host FROM mysql.user WHERE user IN ('xenomorf', 'metahuma');
 SHOW GRANTS FOR 'xenomorf';
 SHOW GRANTS FOR 'metahuma';
 
+/*
+    9) Assigna el rol metahuma com a predeterminat a l’usuari clark. Verifica que pot consultar la taula naus però no les altres
+    i comprova el seu rol actual amb SELECT CURRENT_ROLE();
+
+*/
+
+
+SET DEFAULT ROLE 'metahuma' TO 'clark'@'localhost';
+
+
+-- nos conectamos como clark
+--mysql -u clark -p
+
+SELECT * FROM NAUS;
+SELECT * FROM PLANETES;
+SELECT * FROM TRIPULANTS;
+
+
+SELECT CURRENT_ROLE();
