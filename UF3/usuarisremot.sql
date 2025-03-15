@@ -11,7 +11,7 @@
 
 */
 
-CREATE USER 'et'@'IP_VALIDA' IDENTIFIED BY 'password_segura';
+CREATE USER 'et'@'192.168.1.137' IDENTIFIED BY 'mi_casa';
 
 GRANT INSERT ON galaxia.* TO 'et'@'IP_VALIDA';
 
