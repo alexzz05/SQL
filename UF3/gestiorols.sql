@@ -53,3 +53,28 @@ SELECT * FROM TRIPULANTS;
 
 
 SELECT CURRENT_ROLE();
+
+
+/*
+    10) Afegeix el rol xenomorf a l’usuari clark. Connectat amb clark i activa el nou rol a la sessió actual
+    i comprova que pot accedir a les taules planetes i tripulants, i el nou rol actual amb SELECT CURRENT_ROLE();
+*/
+
+
+GRANT 'xenomorf' TO 'clark'@'IP_VALIDA';
+
+
+-- nos conectamos como clark
+--mysql -u clark -p
+
+
+SELECT CURRENT_ROLE();
+
+SET ROLE ALL;
+
+SELECT CURRENT_ROLE();
+
+
+SELECT * FROM planetes;  
+SELECT * FROM tripulants;  
+
