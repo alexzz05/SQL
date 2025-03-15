@@ -61,5 +61,5 @@ SHOW GRANTS FOR 'et'@'IP_VALIDA';
 
 USE galaxia;
 
-SELECT nom, càrrec FROM tripulants;
+SELECT nom, càrrec FROM TRIPULANTS;
 
