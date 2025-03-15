@@ -27,8 +27,6 @@ FLUSH PRIVILEGES;
 
 
 -- comprobamos que aparecen
-
-
 SELECT user, host FROM mysql.user WHERE user IN ('xenomorf', 'metahuma');
 
 
