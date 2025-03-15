@@ -48,7 +48,7 @@ SELECT * FROM TRIPULANTS;
 */
 
 
-GRANT SELECT (nom, càrrec) ON galaxia.tripulants TO 'et'@'IP_VALIDA';
+GRANT SELECT (nom, càrrec) ON galaxia.TRIPULANTS TO 'et'@'IP_VALIDA';
 
 -- Aplicamos los cambios
 FLUSH PRIVILEGES;
