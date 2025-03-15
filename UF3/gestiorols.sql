@@ -28,8 +28,8 @@ FLUSH PRIVILEGES;
 
 -- comprobamos que aparecen
 
-SELECT * FROM mysql.user;
 
+SELECT user, host FROM mysql.user WHERE user IN ('xenomorf', 'metahuma');
 
 
 SHOW GRANTS FOR 'xenomorf';
