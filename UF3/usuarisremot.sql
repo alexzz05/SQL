@@ -33,8 +33,8 @@ SHOW GRANTS FOR 'et'@'IP_VALIDA';
 
 USE galaxia;
 
--- Intentar insertar un nuevo tripulante
+
 INSERT INTO TRIPULANTS (nom, càrrec) VALUES ('E.T.', 'Explorador');
 
--- Verificar si se insertó correctamente
+--comprobamos que se hayan insertado los datos
 SELECT * FROM TRIPULANTS;
