@@ -40,6 +40,7 @@ SHOW GRANTS FOR 'metahuma';
 */
 
 
+GRANT 'metahuma' TO 'clark'@'localhost';
 SET DEFAULT ROLE 'metahuma' TO 'clark'@'localhost';
 
 
