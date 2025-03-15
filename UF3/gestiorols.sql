@@ -29,3 +29,9 @@ FLUSH PRIVILEGES;
 -- comprobamos que aparecen
 
 SELECT * FROM mysql.user;
+
+
+
+SHOW GRANTS FOR 'xenomorf';
+SHOW GRANTS FOR 'metahuma';
+
