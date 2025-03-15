@@ -46,3 +46,20 @@ SELECT * FROM TRIPULANTS;
 
 
 */
+
+
+GRANT SELECT (nom, càrrec) ON galaxia.tripulants TO 'et'@'IP_VALIDA';
+
+-- Aplicamos los cambios
+FLUSH PRIVILEGES;
+
+SHOW GRANTS FOR 'et'@'IP_VALIDA';
+
+
+-- nos conectamos com et
+-- mysql -u et -h <IP_DEL_SERVIDOR_MYSQL> -p
+
+USE galaxia;
+
+SELECT nom, càrrec FROM tripulants;
+
