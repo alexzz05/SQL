@@ -61,7 +61,7 @@ SELECT CURRENT_ROLE();
 */
 
 
-GRANT 'xenomorf' TO 'clark'@'IP_VALIDA';
+GRANT 'xenomorf' TO 'clark'@'localhost';
 
 
 -- nos conectamos como clark
