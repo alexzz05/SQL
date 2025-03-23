@@ -28,7 +28,7 @@ SHOW GRANTS FOR 'et'@'IP_VALIDA';
 -- para probar la conexion como 'et' desde la maquia remota:
 
 -- nos itentamos conectar a Mysql de manera remota:
- -- mysql -u et -h <IP_DEL_SERVIDOR_MYSQL> -p
+ -- mysql -u et -h <IP> -p
 
 
 USE galaxia;
